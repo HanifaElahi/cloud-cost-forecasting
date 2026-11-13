@@ -60,4 +60,4 @@ The total cost stays the same in this example. The cost per user falls because t
 
 #### Data & confidentiality
 
-*The dataset here is fully synthetic — built specifically for this case study to show the method. The numbers are invented; only the shape of the cost behaviour is meant to be realistic. Nothing here is based on any real company's data or cloud bill.*
+*This is based on a forecasting model I built at work. The numbers are synthetic because the real figures are confidential; the method and the cost behaviour are from the actual analysis.*
