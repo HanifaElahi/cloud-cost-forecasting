@@ -157,4 +157,4 @@ The same model can then be used to see **when those cost increases happen and ho
 
 ---
 
-*Note: All figures in this walkthrough are illustrative. The dataset is synthetic and was created solely for this case study. It does not represent any real company's data, infrastructure, users, or cloud costs.*
+*Note: This is based on a forecasting model I built at work. The numbers are synthetic because the real figures are confidential; the method and the cost behaviour are from the actual analysis.*
