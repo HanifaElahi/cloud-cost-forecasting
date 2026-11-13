@@ -58,6 +58,14 @@ The total cost stays the same in this example. The cost per user falls because t
 
 --- 
 
+## What's in this repo
+
+- [`model/method.md`](model/method.md) — the step-by-step walkthrough, including the approaches I tested and dropped
+- [`data/`](data) — the cost history and the forecast, as CSVs
+- [`assets/`](assets) — the charts used above
+
+---
+
 #### Data & confidentiality
 
 *This is based on a forecasting model I built at work. The numbers are synthetic because the real figures are confidential; the method and the cost behaviour are from the actual analysis.*
