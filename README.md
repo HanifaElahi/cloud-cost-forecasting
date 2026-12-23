@@ -1,6 +1,8 @@
 # Forecasting cloud infrastructure costs at scale
 
-*A short case study on forecasting cloud costs. The interesting part wasn't the model — it was finding that the obvious approach, where cost scales with demand, was wrong, and rebuilding the forecast around how infrastructure cost actually behaves: in steps, not a smooth line.*
+📊 [Short version on my portfolio](https://hanifaelahi.github.io/#case-cloud-cost)
+
+*A short case study on forecasting cloud costs. I expected the bill to grow with demand, but the history showed it rising in steps, so I rebuilt the forecast around that.*
 
 ---
 
